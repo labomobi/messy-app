@@ -31,7 +31,13 @@ Get the latest version from [Releases](https://github.com/labomobi/messy-app/rel
 | Windows (preview) | `messy-<version>-windows-x64-setup.exe` | Windows 11 (most PCs) |
 | Windows (preview) | `messy-<version>-windows-arm64-setup.exe` | Windows 11 on ARM |
 
-- **macOS**: Open the dmg and drag messy into Applications.
+- **macOS**: Open the dmg and drag messy into Applications. Or install it with [Homebrew](https://brew.sh):
+
+  ```sh
+  brew tap labomobi/messy https://github.com/labomobi/messy-app
+  brew install --cask labomobi/messy/messy
+  ```
+
 - **Windows**: The installer isn't signed yet, so SmartScreen may show “Windows protected your PC”. Click **More info** → **Run anyway**.
 - messy checks for updates automatically and asks before installing them. You can also use **Check for Updates…** in the menu.
 
@@ -84,7 +90,13 @@ messy は、Facebook Messenger をブラウザのタブから独立させるデ�
 | Windows（試験版） | `messy-<バージョン>-windows-x64-setup.exe` | Windows 11（ほとんどのパソコン） |
 | Windows（試験版） | `messy-<バージョン>-windows-arm64-setup.exe` | ARM 版の Windows 11 |
 
-- **macOS**: dmg を開き、messy をアプリケーションフォルダにドラッグしてください。
+- **macOS**: dmg を開き、messy をアプリケーションフォルダにドラッグしてください。[Homebrew](https://brew.sh) でも入れられます。
+
+  ```sh
+  brew tap labomobi/messy https://github.com/labomobi/messy-app
+  brew install --cask labomobi/messy/messy
+  ```
+
 - **Windows**: インストーラーに署名をしていないため、「Windows によって PC が保護されました」と表示されることがあります。「**詳細情報**」→「**実行**」で進めてください。
 - messy は新しいバージョンを自動で確認し、確認のうえで更新します。メニューの「**アップデートを確認…**」からも確認できます。
 
