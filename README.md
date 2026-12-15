@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://labo.mobi/messy/icon.png" width="128" height="128" alt="messy">
+  <img src="icon.png" width="128" height="128" alt="messy">
 </p>
 
 <h1 align="center">messy</h1>
