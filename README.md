@@ -41,7 +41,7 @@ Get the latest version from [Releases](https://github.com/labomobi/messy-app/rel
 - **Windows**: The installer isn't signed yet, so SmartScreen may show “Windows protected your PC”. Click **More info** → **Run anyway**.
 - messy checks for updates automatically and asks before installing them. You can also use **Check for Updates…** in the menu.
 
-You don't need the `.app.tar.gz`, `.sig` or `latest.json` files. They are used by the auto-updater.
+You don't need the `.app.tar.gz` or `latest.json` files. They are used by the auto-updater.
 
 ### Features
 
@@ -100,7 +100,7 @@ messy は、Facebook Messenger をブラウザのタブから独立させるデ�
 - **Windows**: インストーラーに署名をしていないため、「Windows によって PC が保護されました」と表示されることがあります。「**詳細情報**」→「**実行**」で進めてください。
 - messy は新しいバージョンを自動で確認し、確認のうえで更新します。メニューの「**アップデートを確認…**」からも確認できます。
 
-`.app.tar.gz`、`.sig`、`latest.json` は自動更新で使うファイルです。ダウンロードする必要はありません。
+`.app.tar.gz` と `latest.json` は自動更新で使うファイルです。ダウンロードする必要はありません。
 
 ### 機能
 
