@@ -1,6 +1,6 @@
 cask "messy" do
-  version "0.0.1"
-  sha256 "f9f747a1859fc089a882b193b7c6c42e4a335c0e7e037f0751475536127083c8"
+  version "0.0.2"
+  sha256 "2a6ad38d1310b10f7664e31dc8fe9d1b01ae86534ba7ce71a3770934f507445d"
 
   url "https://github.com/labomobi/messy-app/releases/download/v#{version}/messy-#{version}.dmg"
   name "messy"
