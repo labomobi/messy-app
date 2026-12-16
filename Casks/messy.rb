@@ -14,7 +14,7 @@ cask "messy" do
 
   # アプリ自身が更新するので、brew upgrade では上書きしない
   auto_updates true
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "messy.app"
 
